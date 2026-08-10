@@ -11,7 +11,6 @@ seoTitle: Workshops | Liminal Coaching
 seoDescription: >-
   Workshops for organizations at a turning point. Designed with you around your
   people and goals, to build leadership, performance, and culture that hold.
-draftCopy: false
 features:
   - title: Built with you
     description: >-

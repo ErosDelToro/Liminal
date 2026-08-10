@@ -13,7 +13,6 @@ seoDescription: >-
   Book Mehdi Moutahir to speak on change, identity, and transition. Talks that
   pair research with lived experience and send an audience home with something
   to use.
-draftCopy: false
 features:
   - title: Conferences
     description: >-

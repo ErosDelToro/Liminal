@@ -15,7 +15,6 @@ seoTitle: Liminal Odyssey Retreat | Liminal Coaching
 seoDescription: >-
   A small-group sailing voyage through the Greek seas, shaped by the hero's
   journey. Examine your life in the landscape where myth and philosophy began.
-draftCopy: false
 highlights:
   - title: A voyage, not a room
     description: >-

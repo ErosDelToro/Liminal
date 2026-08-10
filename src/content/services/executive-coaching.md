@@ -11,7 +11,6 @@ seoTitle: Executive Coaching | Liminal Coaching
 seoDescription: >-
   Executive coaching that develops how you lead, from emotional intelligence and
   communication to decision-making, with your values and your role in alignment.
-draftCopy: false
 features:
   - title: Emotional intelligence
     description: >-

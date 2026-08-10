@@ -19,7 +19,6 @@ seoTitle: Liminal Silence Retreat, Merzouga, Morocco | Liminal Coaching
 seoDescription: >-
   A silent meditation retreat in the Merzouga desert of Morocco. Days of real
   quiet, and nights under one of the darkest skies on earth watching the Milky Way.
-draftCopy: false
 highlights:
   - title: Silence in the Sahara
     description: >-

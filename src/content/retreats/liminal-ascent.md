@@ -16,7 +16,6 @@ seoDescription: >-
   A self-directed endurance program in Zermatt, beneath the Matterhorn. You set
   the objective and arrange your own guides; Liminal provides the frame, the
   information, and the introductions.
-draftCopy: false
 highlights:
   - title: The Ultraks, your distance
     description: >-

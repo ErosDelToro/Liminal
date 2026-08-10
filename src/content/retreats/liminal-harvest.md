@@ -14,7 +14,6 @@ seoTitle: Liminal Harvest Retreat | Liminal Coaching
 seoDescription: >-
   A Fall community ritual at Cœur du Mistral. Harvest pomegranates, take stock of
   the year, and decide what to keep and what to prune before winter.
-draftCopy: false
 highlights:
   - title: A literal and personal harvest
     description: >-

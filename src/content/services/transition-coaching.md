@@ -13,7 +13,6 @@ seoDescription: >-
   Transition coaching for adults at a threshold: a career change, a new role, or
   a chapter ending. Move through it coherent, aligned, and authoring what comes
   next.
-draftCopy: false
 features:
   - title: Finding your ikigai
     description: >-

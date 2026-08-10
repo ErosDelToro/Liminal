@@ -12,25 +12,25 @@
 # now-removed URLs. 301 = permanent (tells Google the page moved for good).
 
 # The old business-coaching service pages were retired in favour of the real
-# offering. Point them at the services index rather than 404.
+# offering. Point each at the closest live page rather than 404.
 [[redirects]]
   from = "/service/growth-coaching"
-  to = "/services"
+  to = "/"
   status = 301
 
 [[redirects]]
   from = "/service/sales-coaching"
-  to = "/services"
+  to = "/"
   status = 301
 
 [[redirects]]
   from = "/service/marketing-coaching"
-  to = "/services"
+  to = "/"
   status = 301
 
 [[redirects]]
   from = "/service/leadership-coaching"
-  to = "/services"
+  to = "/service/executive-coaching"
   status = 301
 
 # Retreats moved out of /service/ into their own /retreats/ category. Preserve
@@ -52,34 +52,11 @@
   to = "/retreats"
   status = 301
 
-# Old blog posts are being replaced with new writing. Send the old URLs to the
-# blog index so inbound links and search results don't dead-end. If a new post
-# reuses one of these slugs, its built file takes precedence automatically.
-[[redirects]]
-  from = "/post/life-coaching-in-the-ai-era-a-revolution-in-personal-development"
-  to = "/blog"
-  status = 301
-
-# Renamed: this post is "The Evolution of Coaching" and now lives at a matching
-# slug. Forward the old Webflow slug straight to the article, not the blog index.
+# Renamed: the old Webflow slug for what is now "The Evolution of Coaching"
+# forwards straight to the renamed article.
 [[redirects]]
   from = "/post/effective-communication-building-stronger-teams-and-relationships"
   to = "/post/the-evolution-of-coaching"
-  status = 301
-
-[[redirects]]
-  from = "/post/the-knowing-doing-gap-why-we-dont-do-what-we-know-we-should"
-  to = "/blog"
-  status = 301
-
-[[redirects]]
-  from = "/post/navigating-lifes-in-between-moments-finding-your-way-through-liminal-spaces"
-  to = "/blog"
-  status = 301
-
-[[redirects]]
-  from = "/post/coaching-consulting-and-therapy-understanding-the-distinct-approaches-to-personal-and-professional-development"
-  to = "/blog"
   status = 301
 
 # NOTE: The bare domain (liminal.coach) is the primary; Netlify 301-redirects

@@ -28,8 +28,6 @@ const services = defineCollection({
     // SEO
     seoTitle: z.string().optional(),
     seoDescription: z.string(),
-    // Copy generated as a placeholder, pending Mehdi's real wording.
-    draftCopy: z.boolean().default(false),
   }),
 });
 
@@ -66,7 +64,6 @@ const retreats = defineCollection({
     highlights: z.array(z.object({ title: z.string(), description: z.string() })),
     seoTitle: z.string().optional(),
     seoDescription: z.string(),
-    draftCopy: z.boolean().default(false),
   }),
 });
 

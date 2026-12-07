@@ -30,10 +30,11 @@ features:
       well-aimed shift ripples outward. We map your culture as the system it is,
       find where that leverage sits, and design the intervention that sets the
       momentum going.
-  - title: Expert facilitation
+  - title: Facilitation that holds a room
     description: >-
-      Developed with subject matter experts and delivered by experienced
-      facilitators who keep a room engaged.
+      I design and lead each session, and bring in expert facilitators and
+      coaches depending on the type of event, so the room stays engaged from the
+      first minute to the last.
   - title: Outcomes you can measure
     description: >-
       We define what success looks like up front and measure against it, with
@@ -44,7 +45,6 @@ The best organizational learning is built with you. We begin by understanding
 your people, your culture, and the change you want to create, then design a
 workshop that speaks directly to it.
 
-Developed with subject matter experts and seasoned facilitators, our sessions
-combine research-grounded content with hands-on practice. The result is growth
+Each session combines research-grounded content with hands-on practice. The result is growth
 that outlasts the day: new skills, shared language, and genuine momentum for the
 change you are after.

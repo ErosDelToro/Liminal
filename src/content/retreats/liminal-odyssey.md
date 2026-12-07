@@ -37,7 +37,7 @@ highlights:
       relying on each other, produces a candour that a conference room rarely does.
 ---
 
-The Liminal Odyssey is our flagship retreat, and the most literal. A small group
+The Liminal Odyssey is where Liminal began, and the most literal. A small group
 sails the Greek seas together, moving between islands and the places where the
 founding myths and philosophies of the West were first told.
 

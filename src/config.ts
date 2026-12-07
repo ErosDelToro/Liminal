@@ -6,7 +6,7 @@
 // The primary "Book a Call" action: Mehdi's free Google Calendar appointment
 // schedule (the exploration-call booking page). Swapping it here updates every
 // "Book a Call" button on the site at once.
-export const BOOKING_URL = "https://calendar.app.google/vDLC7nfRzPNSiUGYA";
+export const BOOKING_URL = "https://calendar.app.google/Wx8pwUsSkca8PSGU7";
 
 // Live now, so buttons link to the booking page (BOOKING_READY = false would
 // fall back to a mailto link instead).

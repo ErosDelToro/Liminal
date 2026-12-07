@@ -7,7 +7,7 @@ intro: >-
   harvest pomegranates by hand, take stock of what the year has grown, and decide
   together what to carry forward and what to let go of before winter.
 location: Cœur du Mistral
-venueUrl: ""
+venueUrl: "https://coeurdumistral.com"
 dates: ""
 heroImage: harvest-farm-dinner
 seoTitle: Liminal Harvest Retreat | Liminal Coaching
@@ -42,7 +42,5 @@ work is seasonal, physical, and shared. Alongside the gratitude comes the
 pruning: naming the beliefs and habits that have quietly stopped earning their
 place, and deciding what to leave in the old year.
 
-These are short weekend programs at Cœur du Mistral, the physical home of the
+These are short weekend programs at <a href="https://coeurdumistral.com" target="_blank" rel="noopener">Cœur du Mistral</a>, the physical home of the
 Liminal work and the Becoming protocol.
-
-_Dates and the link to Cœur du Mistral to be added._
